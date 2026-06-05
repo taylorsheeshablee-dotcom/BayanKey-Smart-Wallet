@@ -1,0 +1,1 @@
+export const zkPolicy = { statement: "A future private eligibility proof can let a user receive targeted aid without revealing full poverty or benefit category on public dashboards.", nullifierProtection: true, capabilityGate: 'Check CAP-0059/CAP-0074/CAP-0075 support on the target network before production use.' };

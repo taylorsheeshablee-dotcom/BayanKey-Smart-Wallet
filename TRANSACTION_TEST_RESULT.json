@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "network": "stellar:testnet",
+  "project": "06-unbanked-mobile-stellar-w",
+  "hash": "afb1c700e000ad2bb07b5cd2e80c886d5438161f22c0e312594f6ba54da0e5f3",
+  "ledger": 2931690,
+  "source": "GCQ3Y33XBYRX4TH6A3NT4PL7UBPD3HPSP3BOWRGV75U64EKG7G3XZATN",
+  "destination": "GDU3ZBD5FXNQUQGEM2HV6FSWPAYVZYPQZR3JQJSY7AQXZKQCI6U6NBO6",
+  "amount": "1 XLM",
+  "explorer": "https://stellar.expert/explorer/testnet/tx/afb1c700e000ad2bb07b5cd2e80c886d5438161f22c0e312594f6ba54da0e5f3",
+  "testedAt": "2026-06-05T14:34:39.965Z"
+}
